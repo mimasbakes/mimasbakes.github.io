@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mima’s Bakes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff6f0;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: #c97a5d;
+      color: white;
+      padding: 35px 20px;
+      text-align: center;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+    h2 {
+      margin-bottom: 15px;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+    .order-btn {
+      display: block;
+      text-align: center;
+      background: #c97a5d;
+      color: white;
+      padding: 16px;
+      margin-top: 30px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mima’s Bakes</h1>
+  <p>Fresh baked cookies</p>
+  <p>Order via Instagram DMs</p>
+</header>
+
+<section>
+  <h2>Menu</h2>
+
+  <div class="menu-item">
+    <span>Chocolate Chip Cookie</span>
+    <span>45 EGP</span>
+  </div>
+
+  <div class="menu-item">
+    <span>Double Chocolate Cookie</span>
+    <span>50 EGP</span>
+  </div>
+
+  <div class="menu-item">
+    <span>Red Velvet Cookie</span>
+    <span>55 EGP</span>
+  </div>
+
+  <p>Cairo delivery • Pickup available</p>
+
+  <a class="order-btn" 
+     href="https://instagram.com/mimasss_bakes" 
+     target="_blank">
+    Order on Instagram
+  </a>
+</section>
+
+<footer>
+  <p>@mimasss_bakes</p>
+</footer>
+
+</body>
+</html>
